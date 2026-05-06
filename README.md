@@ -1,4 +1,5 @@
 # GravityCrossTerm — unified Lean 4 audit project
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20049580.svg)](https://doi.org/10.5281/zenodo.20049580)
 
 Lean 4 / Mathlib formalization project corresponding to the paper:
 
